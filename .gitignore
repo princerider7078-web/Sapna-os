@@ -1,0 +1,27 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+
+# Node
+node_modules/
+.next/
+npm-debug.log*
+
+# Dart / Flutter (also covered in guardian_vault/.gitignore)
+**/.dart_tool/
+**/.flutter-plugins
+**/.flutter-plugins-dependencies
+**/build/
+**/.fvm/
+**/*.g.dart
+**/*.freezed.dart
+
+# Env files (NEVER commit)
+**/.env
+**/.env.local
+**/.env.production
+**/*.keystore
+**/*.jks

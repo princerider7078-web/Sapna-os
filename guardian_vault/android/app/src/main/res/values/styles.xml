@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Material 3 theme. Seed color = Deep Indigo #3F51B5 (PRD §1) -->
+    <style name="Theme.GuardianVault" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:colorPrimary">#3F51B5</item>
+        <item name="android:colorPrimaryDark">#303F9F</item>
+        <item name="android:colorAccent">#FF4081</item>
+        <item name="android:statusBarColor">#1A237E</item>
+        <item name="android:windowBackground">@android:color/white</item>
+    </style>
+</resources>
