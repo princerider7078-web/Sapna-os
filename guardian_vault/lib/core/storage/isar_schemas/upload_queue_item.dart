@@ -18,7 +18,7 @@ part 'upload_queue_item.g.dart';
 @collection
 class UploadQueueItem {
   UploadQueueItem({
-    Id id = Isar.autoIncrement,
+    this.id = Isar.autoIncrement,
     required this.userId,
     required this.deviceId,
     required this.resourceType, // 'photo' | 'video' | 'contact' | 'call_log' | 'location'
@@ -36,8 +36,7 @@ class UploadQueueItem {
     this.remoteId,              // Supabase row id (set after metadata insert)
   });
 
-  @Id()
-  Id id = Isar.autoIncrement;
+  final Id id;
 
   @Index()
   late String userId;

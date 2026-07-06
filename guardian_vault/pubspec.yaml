@@ -72,12 +72,16 @@ dev_dependencies:
   flutter_test:
     sdk: flutter
   flutter_lints: ^4.0.0
-  riverpod_generator: ^2.4.0
-  build_runner: ^2.4.11
-  custom_lint: ^0.6.4
-  riverpod_lint: ^2.3.10
+  build_runner: 2.4.13
   isar_generator: ^3.1.0+1
   mocktail: ^1.0.4
+
+dependency_overrides:
+  analyzer: ^5.13.0
+  meta: ^1.11.0
+  dart_style: 2.3.2
+  build_resolvers: 2.4.0
+  build_runner_core: 7.3.0
 
 flutter:
   uses-material-design: true

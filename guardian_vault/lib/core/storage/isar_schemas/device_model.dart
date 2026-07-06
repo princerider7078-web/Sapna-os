@@ -27,15 +27,15 @@ class DeviceModel {
   });
 
   /// Singleton id. Always 1.
-  final int id;
+  final Id id;
 
   /// Supabase UUID for this device row.
   @Index(unique: true)
-  final String deviceId;
+  String deviceId;
 
   /// Owner's user id.
   @Index()
-  final String userId;
+  String userId;
 
   String deviceName;
   String? deviceModel;
